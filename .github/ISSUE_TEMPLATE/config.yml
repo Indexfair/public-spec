@@ -1,0 +1,12 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Brand-specific factual dispute
+    url: https://indexfair.com/policies/disputes
+    about: Do not publish named-brand evidence in a GitHub Issue.
+  - name: Score or methodology challenge
+    url: https://indexfair.com/policies/score-disputes
+    about: Use the governed IndexFair score-dispute process.
+  - name: Security or private-data report
+    url: https://indexfair.com/privacy/contact
+    about: Do not publish security or private-data details in a GitHub Issue.
+

@@ -1,0 +1,30 @@
+name: Schema defect
+description: Report an ambiguity, incompatibility, or defect in a public schema.
+title: "[schema] "
+labels: [schema]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include personal data, secrets, or named-brand allegations.
+  - type: input
+    id: file
+    attributes:
+      label: File and field
+      placeholder: schemas/public-cell-snapshot.schema.json — publication.state
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Explain the ambiguity, incompatibility, or incorrect behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected contract
+      description: Use a fictional example where helpful.
+    validations:
+      required: true
+

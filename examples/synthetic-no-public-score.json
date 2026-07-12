@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "is_synthetic": true,
+  "artifact_id": "synthetic-GB-example-service-2026-07-12",
+  "brand": {
+    "id": "example-brand",
+    "name": "Example Brand",
+    "official_url": "https://brand.example.invalid"
+  },
+  "cell": {
+    "vertical": "example_service",
+    "geography": "GB",
+    "as_of": "2026-07-12T00:00:00Z"
+  },
+  "publication": {
+    "state": "NO_PUBLIC_SCORE",
+    "score": null,
+    "confidence_interval": null,
+    "rank": null,
+    "published_at": null
+  },
+  "methodology": {
+    "public_label": null,
+    "weight_set_id": null,
+    "lifecycle_status": null,
+    "canonical_url": "https://indexfair.com/methodology"
+  },
+  "evidence": {
+    "observation_count": 0,
+    "source_family_count": 0,
+    "coverage": [
+      {
+        "family": "official_registers",
+        "covered": 0,
+        "total": 3,
+        "status": "planned",
+        "freshness_as_of": null
+      }
+    ]
+  },
+  "limitations": [
+    "Synthetic fixture. It does not describe a real company or a production IndexFair cell.",
+    "No score exists because no certified method or qualifying evidence is attached to this example."
+  ],
+  "integrity": {
+    "canonicalization": "not_yet_issued",
+    "sha256": null,
+    "verify_url": null,
+    "supersedes": null
+  }
+}
+
